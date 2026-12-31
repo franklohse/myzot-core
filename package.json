@@ -1,7 +1,7 @@
 {
   "name": "myzot-core",
   "type": "module",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Zotero plugin that uses profiles to customize item labels and field tooltips, link contributions to their main works, control how they appear in footnotes and bibliographies, and review changes before applying them.",
   "config": {
     "addonName": "MyZot",

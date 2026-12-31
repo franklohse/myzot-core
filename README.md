@@ -73,8 +73,9 @@ Auf dem Mac sollte es ebenso laufen, ist dort aber noch nicht getestet.
 
 1. Laden Sie auf der
    [Downloadseite](https://github.com/franklohse/myzot-core/releases) unter
-   „Assets“ die Datei `myzot-0.9.0.xpi` herunter. In Firefox klicken Sie mit
-   der rechten Maustaste auf die Datei und wählen „Ziel speichern unter …“.
+   „Assets“ die Datei herunter, die auf `.xpi` endet, zum Beispiel
+   `myzot-0.9.1.xpi`. In Firefox klicken Sie mit der rechten Maustaste auf
+   die Datei und wählen „Ziel speichern unter …“.
 2. Wählen Sie in Zotero **Werkzeuge → Plugins**. Klicken Sie oben rechts auf
    das Zahnrad und dann auf **Install Plugin From File…**
 3. Wählen Sie die heruntergeladene Datei aus und starten Sie Zotero neu.
@@ -89,7 +90,7 @@ ausführlich.
 
 ### Bitte beachten
 
-MyZot 0.9.0 ist eine Beta-Fassung. Ich habe das Plugin ursprünglich für den
+MyZot ist noch eine Beta-Fassung. Ich habe das Plugin ursprünglich für den
 eigenen Gebrauch entwickelt. Bei mir läuft es zuverlässig, eine Gewähr kann
 ich aber nicht übernehmen.
 
@@ -168,7 +169,7 @@ MyZot requires Zotero 11. If you use an older version, choose **Help → Check
 for Updates…** in Zotero. MyZot has been tested on Windows only; macOS should
 work as well but is untested so far.
 
-Download `myzot-0.9.0.xpi` from [GitHub
+Download the `.xpi` file (for example `myzot-0.9.1.xpi`) from [GitHub
 Releases](https://github.com/franklohse/myzot-core/releases). In Firefox,
 right-click the file and choose **Save Link As…** To install it, open **Tools
 → Plugins** in Zotero. Click the gear button, choose **Install Plugin From
@@ -185,7 +186,7 @@ automatically translated.
 
 ### Please note
 
-MyZot 0.9.0 is a beta release. I originally built the plugin for my own use.
+MyZot is still a beta release. I originally built the plugin for my own use.
 It works reliably for me, but I can't guarantee it will work for you.
 
 - Back up your Zotero data and the documents in which you cite with Zotero

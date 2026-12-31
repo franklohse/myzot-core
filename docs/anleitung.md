@@ -1,6 +1,6 @@
 # MyZot für Zotero 11: Bedienungsanleitung
 
-Diese Anleitung gilt für MyZot 0.9.0 und Zotero 11 unter Windows. MyZot ist
+Diese Anleitung gilt für MyZot ab Fassung 0.9.0 und Zotero 11 unter Windows. MyZot ist
 noch eine Beta-Fassung. Auf dem Mac und mit LibreOffice wurde es bisher nicht
 erprobt. Arbeiten Sie noch mit einer älteren Zotero-Fassung, wählen Sie in
 Zotero **Hilfe → Auf Updates überprüfen** oder installieren Sie Zotero neu von
@@ -43,13 +43,15 @@ Sicherung, denn sie überträgt auch unbeabsichtigte Änderungen auf andere Ger�
 
 1. Öffnen Sie die Seite
    [github.com/franklohse/myzot-core/releases](https://github.com/franklohse/myzot-core/releases)
-   und laden Sie unter „Assets“ die Datei `myzot-0.9.0.xpi` herunter. In Firefox
+   und laden Sie unter „Assets“ die Datei herunter, die auf `.xpi` endet, zum
+   Beispiel `myzot-0.9.1.xpi`. In Firefox
    klicken Sie mit der rechten Maustaste auf die Datei und wählen
    „Ziel speichern unter …“, sonst versucht Firefox, sie selbst zu installieren.
 2. Öffnen Sie Zotero und wählen Sie **Werkzeuge → Plugins**.
 3. Klicken Sie im englischsprachigen „Plugins Manager“ oben rechts auf das
    Zahnrad und dann auf **Install Plugin From File…**
-4. Wählen Sie die Datei `myzot-0.9.0.xpi` aus und bestätigen Sie die Installation.
+4. Wählen Sie die heruntergeladene `.xpi`-Datei aus und bestätigen Sie die
+   Installation.
 5. Starten Sie Zotero neu. Prüfen Sie, ob unter **Werkzeuge** der Eintrag
    **MyZot** erscheint.
 
