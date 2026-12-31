@@ -35,16 +35,14 @@ Seinen eigentlichen Nutzen zeigt MyZot erst mit einem Profil. Ein Profil kann
   einmal eingeben,
 - Titel für Gerichtsentscheidungen automatisch bilden.
 
-Ein Profil ist eine Textdatei. Die
-[Bedienungsanleitung](docs/anleitung.md) führt Sie durch ein erstes kleines
-Beispiel. Wie Sie ein eigenes Profil aufbauen, erklärt
-[Profile anpassen (ohne Programmierkenntnisse)](docs/profil-anleitung.md).
+Ein Profil ist eine Textdatei. Wie Sie ein eigenes Profil aufbauen, erklärt
+[Ein eigenes Profil erstellen (ohne Programmierkenntnisse)](docs/eigenes-profil.md).
 **Profil exportieren** in den MyZot-Einstellungen liefert eine vollständige
 Vorlage mit allen Eintragsarten für Quellen und ihren Feldern; Notizen und
 Anhänge gehören nicht dazu. Sie füllen nur aus, was Sie ändern möchten. In
 einer Vorlage aus „Zotero Standard“ lassen leere Angaben alles, wie Zotero es
 zeigt. Wie das geht, zeigt die Übung
-[Ihr erstes eigenes Profil](docs/anleitung.md#ihr-erstes-eigenes-profil-titel-als-buchtitel-anzeigen).
+[„Titel“ als „Buchtitel“ anzeigen](docs/eigenes-profil.md#erste-übung-titel-als-buchtitel-anzeigen).
 
 ### Jura-Profil
 
@@ -60,7 +58,9 @@ Plugin enthalten, sondern wird gesondert bereitgestellt. Mit dem Jura-Profil
 - prüfen Sie Ihre Einträge vor der Abgabe auf fehlende Angaben.
 
 Zum Jura-Profil gehören passende Zitierstile für Fußnoten und
-Literaturverzeichnis in Word.
+Literaturverzeichnis in Word. Wie die Arbeit damit aussieht und wie die
+Fußnoten am Ende lauten, zeigt
+[Juristisch zitieren mit Zotero, MyZot und dem Jura-Profil](docs/juristisch-zitieren.md).
 
 Das Jura-Profil wird derzeit erprobt. Wenn Sie es ausprobieren möchten,
 schreiben Sie an [myzot@web.de](mailto:myzot@web.de).
@@ -85,8 +85,10 @@ Auf dem Mac sollte es ebenso laufen, ist dort aber noch nicht getestet.
    Gibt es schon ein gespeichertes Profil mit derselben Kennung, fragt MyZot
    vor dem Ersetzen nach.
 
-Die [Bedienungsanleitung](docs/anleitung.md) beschreibt alle Schritte
-ausführlich.
+Die [Bedienungsanleitung](docs/bedienungsanleitung.md) beschreibt alle
+Schritte ausführlich, auch wie Sie einen Zitierstil hinzufügen und MyZot
+später aktualisieren. Eine Übersicht aller Anleitungen finden Sie im Ordner
+[docs](docs/README.md).
 
 ### Bitte beachten
 
@@ -99,7 +101,8 @@ ich aber nicht übernehmen.
   MyZot Angaben in Ihren Einträgen dauerhaft. Es bildet zum Beispiel Titel für
   Gerichtsentscheidungen oder übernimmt Angaben aus dem Hauptwerk. Das
   Abschalten des Plugins macht solche Änderungen nicht rückgängig. Wie Sie
-  sichern, steht in der [Bedienungsanleitung](docs/anleitung.md).
+  sichern, steht in der
+  [Bedienungsanleitung](docs/bedienungsanleitung.md#vor-der-installation-daten-sichern).
 - MyZot ist ein Hilfsmittel. Für die Richtigkeit Ihrer Fußnoten und Ihres
   Literaturverzeichnisses bleiben Sie selbst verantwortlich.
 
@@ -142,13 +145,13 @@ MyZot becomes really useful with a profile. A profile can
 - generate titles for court decisions.
 
 A profile is a plain text file. See the
-[profile format reference](docs/profile-format-v1.md). The step-by-step
+[profile format reference](docs/profile-format-reference.md). The step-by-step
 guides are in German. **Export profile** in the MyZot settings gives you a
 complete template with every item type for sources and its fields (notes and
 attachments are not included). Fill in only what you want to change. In a
 template from "Zotero Standard", anything left empty stays as Zotero shows
 it. See
-[Exporting a complete profile](docs/profile-format-v1.md#exporting-a-complete-profile).
+[Exporting a complete profile](docs/profile-format-reference.md#exporting-a-complete-profile).
 
 ### Jura profile for German legal citation
 
@@ -158,7 +161,9 @@ court decisions, commentaries and contributions to edited volumes, and comes
 with matching citation styles for Word. A commentary entry inherits the shared
 details from the commentary it belongs to, and you can check your items for
 missing details before you submit your work. The profile and its documentation
-are in German.
+are in German; see
+[Juristisch zitieren mit Zotero, MyZot und dem Jura-Profil](docs/juristisch-zitieren.md)
+for the workflow and sample footnotes.
 
 The Jura profile is currently being tested. If you would like to try it,
 write to [myzot@web.de](mailto:myzot@web.de).
@@ -275,10 +280,13 @@ Contributions (bugfixes, Zotero compatibility updates) are welcome, but this
 is not run as a community-driven project. See [DEV.md](DEV.md) for local
 setup, available scripts, and the build/release workflow.
 
-### Configuration and Format Docs
+### Documentation
 
-- [Profile anpassen (ohne Programmierkenntnisse)](docs/profil-anleitung.md) (Deutsch)
-- [Profile format (technical reference)](docs/profile-format-v1.md) (English)
+- [Overview of all guides](docs/README.md)
+- [Bedienungsanleitung](docs/bedienungsanleitung.md) (German user guide)
+- [Ein eigenes Profil erstellen](docs/eigenes-profil.md) (German guide to writing a profile)
+- [Profile format reference](docs/profile-format-reference.md) (English)
+- [Juristisch zitieren mit Zotero, MyZot und dem Jura-Profil](docs/juristisch-zitieren.md) (German, the separately supplied Jura profile)
 
 ### License
 

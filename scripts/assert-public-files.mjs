@@ -15,9 +15,11 @@ import path from "node:path";
 
 const ALLOWED_PROFILES = new Set(["addon/default.profile.json"]);
 const ALLOWED_DOCS = new Set([
-  "docs/anleitung.md",
-  "docs/profil-anleitung.md",
-  "docs/profile-format-v1.md",
+  "docs/README.md",
+  "docs/bedienungsanleitung.md",
+  "docs/eigenes-profil.md",
+  "docs/juristisch-zitieren.md",
+  "docs/profile-format-reference.md",
 ]);
 const LOCAL_PATTERNS_FILE = "info/private-guard-patterns";
 

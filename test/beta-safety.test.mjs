@@ -258,9 +258,11 @@ test("public guard allows only listed files and reads local patterns", () => {
     track(
       ".env.example",
       "addon/default.profile.json",
-      "docs/anleitung.md",
-      "docs/profil-anleitung.md",
-      "docs/profile-format-v1.md",
+      "docs/README.md",
+      "docs/bedienungsanleitung.md",
+      "docs/eigenes-profil.md",
+      "docs/juristisch-zitieren.md",
+      "docs/profile-format-reference.md",
       "src/index.ts",
     );
     assert.equal(guard().status, 0);
@@ -280,7 +282,7 @@ test("public guard allows only listed files and reads local patterns", () => {
       assert.ok(result.stderr.includes(file), file);
     }
     assert.ok(!result.stderr.includes(" - addon/default.profile.json "));
-    assert.ok(!result.stderr.includes(" - docs/anleitung.md "));
+    assert.ok(!result.stderr.includes(" - docs/bedienungsanleitung.md "));
 
     git("rm", "--cached", "--quiet", "--", ...forbidden);
     // New files that are not ignored count too, so remove them.
