@@ -1,0 +1,85 @@
+{
+  "name": "myzot-core",
+  "type": "module",
+  "version": "0.9.0",
+  "description": "Zotero plugin that uses profiles to customize item labels and field tooltips, link contributions to their main works, control how they appear in footnotes and bibliographies, and review changes before applying them.",
+  "config": {
+    "addonName": "MyZot",
+    "addonID": "myzot@franklohse",
+    "addonRef": "zotrules",
+    "addonInstance": "ZotRules",
+    "prefsPrefix": "extensions.zotero.zotrules"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/franklohse/myzot-core.git"
+  },
+  "author": "franklohse",
+  "bugs": {
+    "url": "https://github.com/franklohse/myzot-core/issues"
+  },
+  "homepage": "https://github.com/franklohse/myzot-core#readme",
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "dev": "zotero-plugin dev",
+    "start": "zotero-plugin serve",
+    "build": "node scripts/patch-toolkit-import.mjs && zotero-plugin build && tsc --noEmit",
+    "profile:fields:check": "node scripts/profile-fields-check.mjs --profile addon/default.profile.json",
+    "profile:fields:fix": "node scripts/profile-fields-check.mjs --profile addon/default.profile.json --fix",
+    "lint:check": "prettier --check . && eslint .",
+    "lint:fix": "prettier --write . && eslint . --fix",
+    "release": "npm run guard:release && zotero-plugin release",
+    "test": "zotero-plugin test",
+    "update-deps": "npm update --save",
+    "postinstall": "node scripts/patch-toolkit-import.mjs",
+    "guard:public": "node scripts/assert-public-files.mjs",
+    "guard:release": "npm run guard:public && node scripts/assert-release-safety.mjs",
+    "test:unit": "node --test \"test/*.test.mjs\"",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "zotero-plugin-toolkit": "7.0.0"
+  },
+  "overrides": {
+    "adm-zip": "^0.6.1",
+    "diff": "^8.0.3",
+    "serialize-javascript": "^7.0.5",
+    "js-yaml": "^4.3.2",
+    "@humanfs/node": "^0.16.8",
+    "mocha": {
+      "diff": "^9.0.0",
+      "js-yaml": "^5.0.0",
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.19"
+    }
+  },
+  "devDependencies": {
+    "@types/chai": "^5.2.3",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^26.6.12",
+    "@zotero-plugin/eslint-config": "^0.6.10",
+    "chai": "^6.3.0",
+    "eslint": "^10.8.1",
+    "husky": "^9.1.7",
+    "mocha": "^12.0.3",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.2",
+    "zotero-plugin-scaffold": "^0.9.4",
+    "zotero-types": "4.1.3"
+  },
+  "prettier": {
+    "printWidth": 80,
+    "tabWidth": 2,
+    "endOfLine": "lf",
+    "overrides": [
+      {
+        "files": [
+          "*.xhtml"
+        ],
+        "options": {
+          "htmlWhitespaceSensitivity": "css"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+echo "Prettier, ESLint und Public-Guard werden ausgeführt..."
+npx prettier --check .
+RESULT=$?
+if [ $RESULT -ne 0 ]; then
+	echo "Prettier-Fehler: Bitte Code formatieren!"
+	exit 1
+fi
+npx eslint .
+RESULT=$?
+if [ $RESULT -ne 0 ]; then
+	echo "ESLint-Fehler: Bitte Code korrigieren!"
+	exit 1
+fi
+npm run guard:public
+RESULT=$?
+if [ $RESULT -ne 0 ]; then
+	echo "Public-Guard-Fehler: Nicht freigegebene Dateien aus dem Tracking entfernen!"
+	exit 1
+fi
+echo "Lint, Formatierung und Public-Guard OK. Commit wird fortgesetzt."

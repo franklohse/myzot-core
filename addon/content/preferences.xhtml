@@ -1,0 +1,80 @@
+<linkset>
+  <html:link rel="localization" href="__addonRef__-preferences.ftl" />
+</linkset>
+<!--
+  Two ways start this pane, on purpose: the inline onload below (proven in
+  Zotero 10, works in Zotero 11 while Zotero keeps the chrome CSP for inline
+  handlers off) and content/preferences.js, registered as pane script
+  (CSP-safe). The initialisation runs only once per preferences window, see
+  handlePreferencesEvent in src/modules/preferencesPane.ts.
+-->
+<groupbox
+  id="zotero-prefpane-__addonRef__-root"
+  onload="Zotero.__addonInstance__.hooks.onPrefsEvent('load', { window })"
+>
+  <label><html:h2 data-l10n-id="pref-title"></html:h2></label>
+  <checkbox
+    id="zotero-prefpane-__addonRef__-compact-layout"
+    preference="compactFieldLayout"
+    data-l10n-id="pref-layout-compact"
+  />
+  <description
+    data-l10n-id="pref-layout-compact-shortcut-help"
+    style="
+      margin-inline-start: 24px;
+      margin-bottom: 6px;
+      color: var(--text-color-deemphasized);
+    "
+  />
+  <checkbox
+    id="zotero-prefpane-__addonRef__-parent-grouping"
+    preference="parentUri.groupChildrenInItemList"
+    data-l10n-id="pref-parent-grouping"
+  />
+  <description
+    data-l10n-id="pref-parent-grouping-help"
+    style="
+      margin-inline-start: 24px;
+      margin-bottom: 6px;
+      color: var(--text-color-deemphasized);
+    "
+  />
+  <checkbox
+    id="zotero-prefpane-__addonRef__-parent-category-sorting"
+    preference="parentUri.categorySortInItemList"
+    data-l10n-id="pref-parent-category-sorting"
+  />
+  <description
+    data-l10n-id="pref-parent-category-sorting-help"
+    style="
+      margin-inline-start: 24px;
+      margin-bottom: 6px;
+      color: var(--text-color-deemphasized);
+    "
+  />
+  <hbox align="center" style="margin-top: 8px; gap: 8px">
+    <label
+      control="zotero-prefpane-__addonRef__-profile-list"
+      data-l10n-id="pref-profile-list"
+    ></label>
+    <menulist
+      id="zotero-prefpane-__addonRef__-profile-list"
+      native="true"
+      style="min-width: 200px"
+    >
+      <menupopup></menupopup>
+    </menulist>
+    <html:button
+      id="zotero-prefpane-__addonRef__-profile-import"
+      data-l10n-id="pref-profile-import"
+    ></html:button>
+    <html:button
+      id="zotero-prefpane-__addonRef__-profile-export"
+      data-l10n-id="pref-profile-export"
+    ></html:button>
+  </hbox>
+  <description
+    data-l10n-id="pref-profile-export-help"
+    style="margin-top: 6px; color: var(--text-color-deemphasized)"
+  />
+</groupbox>

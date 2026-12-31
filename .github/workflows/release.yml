@@ -1,0 +1,22 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - v**
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  create-release:
+    # zotero-plugin-dev/workflows pinned to main as of 2026-12-30 (git ls-remote).
+    uses: zotero-plugin-dev/workflows/.github/workflows/release-plugin.yml@8a3af24deb82e32c79135302f46e74c9cdf95d9c
+    # You can customize any of the inputs here.
+    # If you omit an input, its default value will be used.
+    with:
+      build: "npm run build"
+      release: "npm run release"
+    # No secrets: inherit. The workflow falls back to the job's GITHUB_TOKEN.

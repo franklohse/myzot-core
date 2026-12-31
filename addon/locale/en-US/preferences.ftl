@@ -1,0 +1,14 @@
+pref-title = MyZot
+pref-layout-compact =
+    .label = Hide unnecessary fields (compact view)
+pref-layout-compact-shortcut-help = You can also switch views with Ctrl+Alt+L or under Tools → MyZot.
+pref-parent-grouping =
+    .label = Show contributions below their main work
+pref-parent-grouping-help = This applies to contributions linked to exactly one main work.
+pref-parent-category-sorting =
+    .label = Sort by category, then by title
+pref-parent-category-sorting-help = MyZot sorts books and articles by title within each category, and court decisions by court, then by date (newest first).
+pref-profile-list = Available profiles:
+pref-profile-import = Import profile
+pref-profile-export = Export profile
+pref-profile-export-help = “Export profile” saves the settings of the active profile as a file. It does not back up your library. The file lists all item types for sources with their fields (notes and attachments are not included). Anything the profile does not change appears as empty quotation marks (""). You can edit the file and import it again. A file exported from “Zotero Standard” becomes your own profile, “My Profile” (possibly with a number), when you import it.

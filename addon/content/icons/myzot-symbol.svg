@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 350 260">
+  <defs>
+    <path id="terminal" d="M0 -9H5L9 -17H16L20 -9L24 9H0Z" />
+  </defs>
+  <g fill="context-fill">
+    <path d="M31 239V17L96.5 91L162 17V239" fill="none" stroke="context-fill" stroke-width="19" stroke-linecap="butt" stroke-linejoin="round" />
+    <use href="#terminal" transform="translate(31 215) rotate(90)" />
+    <use href="#terminal" transform="translate(162 215) scale(-1 1) rotate(90)" />
+    <path d="M220 76H323L207 236H314" fill="none" stroke="context-fill" stroke-width="19" stroke-linecap="butt" stroke-linejoin="round" />
+    <use href="#terminal" transform="translate(222 76) rotate(180)" />
+    <use href="#terminal" transform="translate(313 236)" />
+  </g>
+</svg>
